@@ -1,0 +1,159 @@
+{
+  "informe": 6,
+  "fecha_revision_utc": "2026-11-30T15:51:32.711160+00:00",
+  "fecha_documento_original": "2026-11-29",
+  "periodo": [
+    "2026-11-23",
+    "2026-11-29"
+  ],
+  "alcance": "Auditoría de la versión web frente al original y el artículo canónico, con revisión visual de sus cinco páginas.",
+  "versiones": {
+    "web": {
+      "pdf": "content/informes-pdf/informe-valomi-n-6-semana-del-23-11-al-29-11-2026/pdf-diseno.pdf",
+      "sha256": "42f242f2aab4e95f9b0737a2f664d7cf14eeae80af31e12408d8c07b7a6686d9",
+      "bytes": 108645,
+      "paginas": 5,
+      "original": "public/documentos/originales/informe-6-web.pdf",
+      "sha256_original": "9b1d76fd997c96b8ed49f211b48b2c14654e11a74a2fd055d6e11bcbfc72eee6",
+      "tokens_en_orden": 1511,
+      "bloques_y_celdas_en_orden": 104,
+      "secuencia_completa_identica_tras_sustitucion_autorizada": true,
+      "tres_tablas_identicas_celda_por_celda": true,
+      "filas_de_datos": [
+        3,
+        4,
+        12
+      ],
+      "encabezados_repetidos_excluidos": [
+        [
+          "Zona y relato",
+          "Fecha del hecho",
+          "Publicación"
+        ],
+        [
+          "Fuente",
+          "Fecha del hecho",
+          "Publicación"
+        ]
+      ],
+      "urls_activas_exactas": [
+        "https://buenosairesnoticia.com.ar/nota/9375/esta-detenido-se-resistio-al-robo-y-lo-apunalo-con-una-cuchilla-de-carnicero",
+        "https://el1.com.ar/policiales/una-viuda-negra-quedo-registrada-mientras-preparaba-la-droga-para-su-victima-en-ramos-mejia-cinco-detenidos/",
+        "https://eloperativo.com/2026/11/25/lomas-del-mirador/paseaba-a-su-perro-y-termino-siendo-testigo-involuntario-de-un-robo/",
+        "https://elpolicial.com.ar/2026/11/25/video-una-camara-en-el-bano-grabo-a-una-viuda-negra-mientras-preparaba-una-sustancia-y-hablaba-con-sus-complices/",
+        "https://noticias.mitelefe.com/actualidad/brutal-asalto-en-lomas-del-mirador-apunalo-a-un-joven-con-una-cuchilla-para-robarle-la-bicicleta-pid2573217",
+        "https://tn.com.ar/policiales/2026/11/27/video-un-ladron-apunalo-a-un-joven-con-una-cuchilla-para-robarle-la-bicicleta-en-lomas-del-mirador-y-lo-dejo-grave/",
+        "https://www.a24.com/policiales/lo-apunalaron-robarle-la-bicicleta-y-quedo-internado-grave-estado-n1620631",
+        "https://www.eltrecetv.com.ar/arriba-argentinos/2026/11/27/lo-atacaron-a-cuchillazos-en-un-kiosco-de-lomas-del-mirador-para-robarle-la-bicicleta-el-video-del-momento/",
+        "https://www.smnoticias.com/noticias/291823",
+        "https://x.com/Inforbanodiario/status/2126098723180818784",
+        "https://x.com/i/status/2125632694222574075"
+      ],
+      "fuentes_incorporadas": {
+        "AAAAAA+LiberationSans-Bold": {
+          "embedded_bytes": 22472,
+          "format": "ttf"
+        },
+        "BAAAAA+LiberationSans": {
+          "embedded_bytes": 35848,
+          "format": "ttf"
+        }
+      },
+      "tamano_cuerpo_nominal_pt": 11,
+      "tamano_tablas_notas_nominal_pt": 9.5,
+      "tamanos_tablas_extraidos_pt": [
+        9.495
+      ],
+      "titulo_nominal_pt": 23,
+      "encabezados_seccion_nominal_pt": 15,
+      "subtitulos_nominal_pt": 12,
+      "encabezado_metadatos_y_pies_pt": 9,
+      "marca_textual_encabezado_pt": 12,
+      "formato": "A4",
+      "margenes_configurados_mm": {
+        "superior": 22,
+        "derecho": 18,
+        "inferior": 20,
+        "izquierdo": 18
+      },
+      "paginas_revisadas_visualmente": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "recortes_solapamientos_filas_partidas_titulos_huerfanos": false,
+      "cierre_completo_y_agrupado": true,
+      "limites_texto_por_pagina_pt": [
+        {
+          "pagina": 1,
+          "bbox": [
+            51.0,
+            62.65442657470703,
+            540.905029296875,
+            725.0121459960938
+          ]
+        },
+        {
+          "pagina": 2,
+          "bbox": [
+            51.0,
+            62.63671875,
+            542.2928466796875,
+            734.7621459960938
+          ]
+        },
+        {
+          "pagina": 3,
+          "bbox": [
+            51.0,
+            72.6708984375,
+            542.0400390625,
+            737.7621459960938
+          ]
+        },
+        {
+          "pagina": 4,
+          "bbox": [
+            51.0,
+            70.90442657470703,
+            529.2554931640625,
+            738.5121459960938
+          ]
+        },
+        {
+          "pagina": 5,
+          "bbox": [
+            51.0,
+            70.90442657470703,
+            525.4793701171875,
+            626.7621459960938
+          ]
+        }
+      ]
+    }
+  },
+  "sustituciones_autorizadas": [
+    {
+      "ubicacion": "Encabezado de la tabla Dónde",
+      "antes": "Denuncias vecinales sin confirmar",
+      "despues": "Reportes de vecinos"
+    }
+  ],
+  "observacion_calendario": {
+    "texto_conservado": "lunes 24/11/2026",
+    "dia_del_calendario": "martes",
+    "decision_usuario": "Conservar el texto recibido por ahora",
+    "estado": "Observación aceptada; se preservan todos los días y fechas literalmente, sin bloquear la preparación."
+  },
+  "criterio_textual": [
+    "Se comparan todos los bloques, listas, cifras, celdas y URL en orden; no solo frecuencias de caracteres.",
+    "Se excluyen encabezados y pies generados de imprenta.",
+    "Las tablas continuadas se reconstruyen sin duplicar su encabezado; ninguna fila se divide entre páginas.",
+    "Las URL partidas se recomponen conservando los guiones reales y los destinos de las anotaciones originales.",
+    "Se aplica únicamente el rótulo autorizado Reportes de vecinos; las aclaraciones de verificación y la advertencia final se conservan."
+  ],
+  "nota_redondeo_pt": "Chromium extrae 10.995/9.495/22.995 para CSS nominales 11/9.5/23; tolerancia de medición de 0.01 pt.",
+  "pendiente": "Los adjuntos no incluyen el logo oficial. La maqueta conserva marca textual, sin inventar una marca de agua oficial."
+}

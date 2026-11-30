@@ -1,0 +1,17 @@
+titulo: "Informe VaLoMi N.º 6: lo apuñalaron para sacarle la bici"
+numero: 6
+edicion: Semana del 23/11 al 29/11/2026
+fechaPublicacion: 2026-11-29
+periodoDesde: 2026-11-23
+periodoHasta: 2026-11-29
+pdf: pdf-diseno.pdf
+paginas: 5
+versionWeb: versionWeb.html
+resumen: ''
+estado:
+  discriminant: aprobado
+  value:
+    aprobadoPor: Preparación solicitada por la usuaria
+    fechaAprobacion: 2026-11-30
+correcciones: []
+esEjemplo: false
