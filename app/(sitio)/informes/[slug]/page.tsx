@@ -85,7 +85,7 @@ export default async function PaginaInforme({ params }: Props) {
               <p>{edicionRevisada
                 ? 'La descarga corresponde a la edición revisada con la tabla de contrastación ciudadana, también publicada en esta página.'
                 : 'La descarga corresponde a la edición web del informe, también publicada en esta página.'}</p>
-              {i.numero === 5 ? (
+              {!edicionRevisada ? (
                 <p><a href={`/informes/${i.slug}/pdf?archivo=${encodeURIComponent(i.pdf)}`} download={`VaLoMi-${i.slug}.pdf`}>Descargá el PDF</a></p>
               ) : (
                 <p><a href={`/documentos/originales/informe-${i.numero}-web.pdf`}>{edicionRevisada ? 'Consultar PDF anterior (archivo)' : 'Consultar PDF original recibido (archivo)'}</a></p>
