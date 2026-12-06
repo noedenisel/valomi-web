@@ -1,0 +1,17 @@
+titulo: "Informe VaLoMi N.º 7: motochorros en Lomas del Mirador y Ramos Mejía"
+numero: 7
+edicion: Semana del 30/11 al 06/12/2026
+fechaPublicacion: 2026-12-06
+periodoDesde: 2026-11-30
+periodoHasta: 2026-12-06
+pdf: pdf-diseno.pdf
+paginas: 3
+versionWeb: versionWeb.html
+resumen: ''
+estado:
+  discriminant: aprobado
+  value:
+    aprobadoPor: Preparación solicitada por la usuaria
+    fechaAprobacion: 2026-12-06
+correcciones: []
+esEjemplo: false

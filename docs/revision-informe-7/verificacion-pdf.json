@@ -1,0 +1,124 @@
+{
+  "informe": 7,
+  "fecha_revision_utc": "2026-12-06T20:26:33.088805+00:00",
+  "fecha_documento_original": "2026-12-06",
+  "periodo": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "alcance": "Auditoría de la versión web frente al original y el artículo canónico, con revisión visual de sus tres páginas.",
+  "versiones": {
+    "web": {
+      "pdf": "content/informes-pdf/informe-valomi-n-7-semana-del-30-11-al-06-12-2026/pdf-diseno.pdf",
+      "sha256": "fc2e92ede5bb53e07f32818bb6b28015d41d874babcbde583f6d539735f95e0c",
+      "bytes": 75799,
+      "paginas": 3,
+      "original": "public/documentos/originales/informe-7-web.pdf",
+      "sha256_original": "7890b4b54704e32814805ca275919038858b9bbed4358b981761808076bfbb75",
+      "tokens_en_orden": 932,
+      "bloques_y_celdas_en_orden": 69,
+      "secuencia_completa_identica_tras_sustitucion_autorizada": true,
+      "dos_tablas_identicas_celda_por_celda": true,
+      "filas_de_datos": [
+        2,
+        8
+      ],
+      "encabezados_repetidos_excluidos": [],
+      "urls_activas_exactas": [
+        "https://buenosairesnoticia.com.ar/nota/9397/no-le-tuvieron-piedad-motochorros-emboscaron-a-un-joven-que-les-rogo-que-no-le-roben",
+        "https://x.com/buenosaires_n/status/2128066655498740057",
+        "https://buenosairesnoticia.com.ar/nota/9380/la-peor-bienvenida-regresaron-de-un-viaje-y-les-robaron-hasta-las-valijas/",
+        "https://x.com/buenosaires_n/status/2127122928131047933",
+        "https://elpolicial.com.ar/2026/11/30/video-volvian-de-viaje-y-les-robaron-el-auto-con-todas-sus-valijas-dos-detenidos/",
+        "https://x.com/ElPolicialOK/status/2127389070963994840",
+        "https://almafuertenoticias.com.ar/lomas-del-mirador-atacaron-a-un-chofer-de-la-linea-620/",
+        "https://x.com/NacionalMatanza/status/2127944054516170759"
+      ],
+      "urls_destino_y_orden_identicos_al_original": true,
+      "fuentes_incorporadas": {
+        "AAAAAA+LiberationSans-Bold": {
+          "embedded_bytes": 18120,
+          "format": "ttf"
+        },
+        "BAAAAA+LiberationSans": {
+          "embedded_bytes": 33448,
+          "format": "ttf"
+        }
+      },
+      "tamano_cuerpo_nominal_pt": 11,
+      "tamano_tablas_notas_nominal_pt": 9.5,
+      "tamanos_tablas_extraidos_pt": [
+        9.495
+      ],
+      "cuerpo_extraido_pt": 10.995,
+      "titulo_nominal_pt": 23,
+      "encabezados_seccion_nominal_pt": 15,
+      "subtitulos_nominal_pt": 12,
+      "encabezado_metadatos_y_pies_pt": 9,
+      "marca_textual_encabezado_pt": 12,
+      "formato": "A4",
+      "margenes_configurados_mm": {
+        "superior": 22,
+        "derecho": 18,
+        "inferior": 20,
+        "izquierdo": 18
+      },
+      "paginas_revisadas_visualmente": [
+        1,
+        2,
+        3
+      ],
+      "recortes_solapamientos_filas_partidas_titulos_huerfanos": false,
+      "cierre_completo_y_agrupado": true,
+      "limites_texto_por_pagina_pt": [
+        {
+          "pagina": 1,
+          "bbox": [
+            51.0,
+            62.65442657470703,
+            538.0321655273438,
+            777.8300170898438
+          ]
+        },
+        {
+          "pagina": 2,
+          "bbox": [
+            51.0,
+            64.29651641845703,
+            540.4434204101562,
+            778.5800170898438
+          ]
+        },
+        {
+          "pagina": 3,
+          "bbox": [
+            51.0,
+            70.90442657470703,
+            534.5462646484375,
+            736.2621459960938
+          ]
+        }
+      ],
+      "observaciones_menores": [
+        "La página 3 empieza con la nota fechada del relato vecinal que termina en la página 2. La línea ámbar mantiene el contexto de continuación; no es una advertencia editorial huérfana."
+      ],
+      "bloqueos": []
+    }
+  },
+  "sustituciones_autorizadas": [
+    {
+      "ubicacion": "Encabezado de la tabla Dónde",
+      "antes": "Denuncias vecinales sin confirmar",
+      "despues": "Reportes de vecinos"
+    }
+  ],
+  "observacion_fechas": "Se conservan literalmente las fechas del hecho y de publicación, incluidas las del 27 y 28 de noviembre anteriores al período del informe. No se detectaron contradicciones entre los días de la semana escritos y el calendario.",
+  "criterio_textual": [
+    "Se comparan todos los bloques, listas, cifras, celdas y URL en orden; no solo frecuencias de caracteres.",
+    "Se excluyen encabezados y pies generados de imprenta.",
+    "Las tablas se verifican celda por celda; ninguna fila se divide entre páginas.",
+    "Las URL partidas se recomponen conservando los guiones reales y los destinos de las anotaciones originales.",
+    "Se aplica únicamente el rótulo autorizado Reportes de vecinos; las aclaraciones de verificación y la advertencia final se conservan."
+  ],
+  "nota_redondeo_pt": "Chromium extrae 10.995/9.495/22.995 pt para tamaños CSS nominales 11/9.5/23; tolerancia de 0.01 pt."
+}
