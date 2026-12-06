@@ -37,7 +37,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--alto-encabezado) + 16px); -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--alto-encabezado) + 16px); scroll-padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px)); -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body {
@@ -89,9 +89,16 @@ mark.pendiente {
   -webkit-box-decoration-break: clone;
 }
 
+/* Acceso permanente al mapa ------------------------------------------------ */
+.acceso-reportar {
+  position: fixed; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); left: 50%;
+  transform: translateX(-50%); z-index: 60;
+  width: max-content; max-width: calc(100% - 32px);
+}
+.acceso-reportar .contenedor { display: flex; justify-content: center; width: auto; max-width: none; padding: 0; }
+.acceso-reportar .boton { max-width: 100%; text-align: center; box-shadow: 0 4px 16px rgb(18 20 23 / 0.25); }
+
 /* Aviso de emergencias ----------------------------------------------------- */
-.acceso-reportar { background: var(--gris-100); padding-block: 12px; }
-.acceso-reportar .contenedor { display: flex; justify-content: center; }
 .aviso { font-size: 0.875rem; line-height: 1.45; }
 .aviso p { margin: 0; }
 .aviso__interior { display: flex; gap: 10px; align-items: flex-start; }
@@ -146,6 +153,9 @@ mark.pendiente {
   position: absolute; left: 0; right: 0; top: var(--alto-encabezado);
   background: var(--blanco); border-bottom: 1px solid var(--gris-200); box-shadow: var(--sombra);
   display: flex; flex-direction: column; padding: 8px var(--gutter) 16px;
+  max-height: calc(100dvh - var(--alto-encabezado) - 6rem - env(safe-area-inset-bottom, 0px));
+  overflow-y: auto; overscroll-behavior: contain;
+  padding-bottom: 7rem;
 }
 .nav-movil__panel a {
   color: var(--gris-900); text-decoration: none; font-weight: 600; padding: 14px 4px; border-bottom: 1px solid var(--gris-100);
@@ -451,7 +461,7 @@ mark.pendiente {
 @media (max-width: 520px) { .legal__datos { grid-template-columns: 1fr; } .legal__datos dd { margin-bottom: 8px; } }
 
 /* Pie ---------------------------------------------------------------------- */
-.pie { background: var(--gris-950); color: var(--gris-300); padding-top: 56px; font-size: 0.95rem; }
+.pie { background: var(--gris-950); color: var(--gris-300); padding-top: 56px; padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px)); font-size: 0.95rem; }
 .pie__interior { display: grid; gap: 40px; padding-bottom: 40px; }
 .pie__marca p { margin: 16px 0 0; max-width: 28em; }
 .pie__lema { color: var(--blanco); font-weight: 700; }
