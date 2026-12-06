@@ -1,6 +1,6 @@
 {
-  "checked_utc": "2026-12-06T20:27:10.241132+00:00",
-  "base": "http://127.0.0.1:3040",
+  "checked_utc": "2026-12-06T20:41:03.705173+00:00",
+  "base": "http://127.0.0.1:3041",
   "baseline_commit": "f241512f4fcfb83a90ad4163a10de48f0180d30a",
   "report": 7,
   "slug": "informe-valomi-n-7-semana-del-30-11-al-06-12-2026",
@@ -13,7 +13,7 @@
   "checks_count": 225,
   "failures": [],
   "scope": "GET/HEAD únicamente; ningún envío de formularios, suscripciones, correos, reportes ni archivos. Canon conservado sin inferir ni corregir por cuenta propia fechas, días o hechos.",
-  "source_html_sha256": "7e95cf22b8297e339fc4abe57cce165c10f9592d2ce0cbea44ad3086e47a6f00",
+  "source_html_sha256": "ce699cb2d3dd2da49218b47520710e47cd527afc2b759564a2a4e4df10c7ca34",
   "source_table_rows": [
     2,
     8
@@ -363,8 +363,8 @@
     "status": 200,
     "content_type": "application/pdf",
     "cache_control": "public, max-age=300, must-revalidate",
-    "bytes": 75799,
-    "sha256": "fc2e92ede5bb53e07f32818bb6b28015d41d874babcbde583f6d539735f95e0c",
+    "bytes": 75534,
+    "sha256": "1c3e27b7f8a22bae49a20bb738f3fd631933b5e511349ff9d612abd24c81da55",
     "label": "principal",
     "pages": 3
   },

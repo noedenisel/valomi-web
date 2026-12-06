@@ -1,6 +1,6 @@
 {
   "informe": 7,
-  "fecha_revision_utc": "2026-12-06T20:26:33.088805+00:00",
+  "fecha_revision_utc": "2026-12-06T20:39:48.572091+00:00",
   "fecha_documento_original": "2026-12-06",
   "periodo": [
     "2026-11-30",
@@ -10,12 +10,12 @@
   "versiones": {
     "web": {
       "pdf": "content/informes-pdf/informe-valomi-n-7-semana-del-30-11-al-06-12-2026/pdf-diseno.pdf",
-      "sha256": "fc2e92ede5bb53e07f32818bb6b28015d41d874babcbde583f6d539735f95e0c",
-      "bytes": 75799,
+      "sha256": "1c3e27b7f8a22bae49a20bb738f3fd631933b5e511349ff9d612abd24c81da55",
+      "bytes": 75534,
       "paginas": 3,
       "original": "public/documentos/originales/informe-7-web.pdf",
       "sha256_original": "7890b4b54704e32814805ca275919038858b9bbed4358b981761808076bfbb75",
-      "tokens_en_orden": 932,
+      "tokens_en_orden": 930,
       "bloques_y_celdas_en_orden": 69,
       "secuencia_completa_identica_tras_sustitucion_autorizada": true,
       "dos_tablas_identicas_celda_por_celda": true,
@@ -41,7 +41,7 @@
           "format": "ttf"
         },
         "BAAAAA+LiberationSans": {
-          "embedded_bytes": 33448,
+          "embedded_bytes": 32088,
           "format": "ttf"
         }
       },
@@ -94,8 +94,8 @@
           "bbox": [
             51.0,
             70.90442657470703,
-            534.5462646484375,
-            736.2621459960938
+            529.885986328125,
+            749.7621459960938
           ]
         }
       ],
@@ -110,15 +110,59 @@
       "ubicacion": "Encabezado de la tabla Dónde",
       "antes": "Denuncias vecinales sin confirmar",
       "despues": "Reportes de vecinos"
+    },
+    {
+      "ubicacion": "Redacción del reporte vecinal / fecha no informada",
+      "antes": " No está confirmado.",
+      "despues": ""
+    },
+    {
+      "ubicacion": "Redacción del reporte vecinal / fecha no informada",
+      "antes": "Relatos de vecinos que no confirmó la Policía ni la Justicia. No son hechos comprobados.",
+      "despues": "Reportes de vecinos publicados por El Nacional de Matanza."
+    },
+    {
+      "ubicacion": "Redacción del reporte vecinal / fecha no informada",
+      "antes": "No se precisaron calles, fechas ni cantidad de víctimas, y no hay confirmación policial.",
+      "despues": "No se precisaron calles, fechas ni cantidad de víctimas."
+    },
+    {
+      "ubicacion": "Redacción del reporte vecinal / fecha no informada",
+      "antes": "Fecha de los hechos: serie reciente, sin fechas precisas.",
+      "despues": "Fecha de los hechos: sin informar (serie reciente)."
+    },
+    {
+      "ubicacion": "Tabla Fuentes, fila 2, fecha del hecho",
+      "antes": "Ídem",
+      "despues": "Lunes 30/11/2026, 21:20 aprox."
+    },
+    {
+      "ubicacion": "Tabla Fuentes, fila 4, fecha del hecho",
+      "antes": "Ídem",
+      "despues": "Sábado 28/11/2026, 18:00 aprox."
+    },
+    {
+      "ubicacion": "Tabla Fuentes, fila 5, fecha del hecho",
+      "antes": "Ídem; detenciones sin hora informada",
+      "despues": "Sábado 28/11/2026, 18:00 aprox.; detenciones informadas el 30/11/2026, sin hora."
+    },
+    {
+      "ubicacion": "Tabla Fuentes, fila 6, fecha del hecho",
+      "antes": "Ídem",
+      "despues": "Sábado 28/11/2026, 18:00 aprox."
+    },
+    {
+      "ubicacion": "Tabla Fuentes, fila 8, fecha del hecho",
+      "antes": "Sin fechas precisas",
+      "despues": "Sin informar"
     }
   ],
   "observacion_fechas": "Se conservan literalmente las fechas del hecho y de publicación, incluidas las del 27 y 28 de noviembre anteriores al período del informe. No se detectaron contradicciones entre los días de la semana escritos y el calendario.",
   "criterio_textual": [
-    "Se comparan todos los bloques, listas, cifras, celdas y URL en orden; no solo frecuencias de caracteres.",
+    "Se comparan todos los bloques, listas, cifras, celdas y URL en orden contra la fuente, aplicando las correcciones expresamente solicitadas por la usuaria.",
     "Se excluyen encabezados y pies generados de imprenta.",
-    "Las tablas se verifican celda por celda; ninguna fila se divide entre páginas.",
-    "Las URL partidas se recomponen conservando los guiones reales y los destinos de las anotaciones originales.",
-    "Se aplica únicamente el rótulo autorizado Reportes de vecinos; las aclaraciones de verificación y la advertencia final se conservan."
+    "Ídem se reemplaza por la fecha del mismo hecho; la fecha no conocida figura como Sin informar. La fecha de publicación no se usa como fecha del hecho.",
+    "El reporte publicado queda atribuido a El Nacional de Matanza y se retira la calificación No está confirmado. Se conservan las fechas, localidades y cantidades no publicadas como información faltante."
   ],
   "nota_redondeo_pt": "Chromium extrae 10.995/9.495/22.995 pt para tamaños CSS nominales 11/9.5/23; tolerancia de 0.01 pt."
 }
