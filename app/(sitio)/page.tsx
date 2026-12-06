@@ -33,7 +33,7 @@ const SITUACION = {
   'plazo-vencido': 'Plazo vencido sin respuesta',
   'reclamo-presentado': 'Reclamo presentado',
 } as const;
-const CORTE_SEGUIMIENTO = '2026-11-19';
+const CORTE_SEGUIMIENTO = '2026-11-30';
 
 export default async function Inicio() {
   const [qs, contacto, informes, medios, propuestas, seguimiento, videos] = await Promise.all([
@@ -390,17 +390,16 @@ export default async function Inicio() {
             <p className="seccion__antetitulo">Seguimiento y transparencia</p>
             <h2 id="seguimiento-titulo">Qué pedimos y qué se responde</h2>
             <p className="seccion__bajada">
-              Seguimos las solicitudes de acceso a la información pública de VaLoMi sobre seguridad,
-              fondos y recursos en La Matanza. Distinguimos los actos de trámite de las respuestas sobre el contenido.
+              El 4 de noviembre VaLoMi hizo {solicitudesSeguimiento.length} pedidos de información con {puntosSeguimiento} preguntas
+              a la Provincia, la Nación, el Municipio, el Concejo Deliberante y la Procuración. Al 30 de noviembre,
+              26 días después, ningún organismo entregó la información pedida.
             </p>
           </header>
           <p className="seguimiento__datos">
             <strong>{solicitudesSeguimiento.length} solicitudes · {puntosSeguimiento} puntos documentales.</strong>{' '}
             Última actualización: <time dateTime={CORTE_SEGUIMIENTO}>{fechaLarga(CORTE_SEGUIMIENTO)}</time>.
           </p>
-          <p>Al {fechaLarga(CORTE_SEGUIMIENTO)}, los {puntosSeguimiento} puntos siguen pendientes de una respuesta de contenido.
-            Un pedido de requisitos formales, un acuse automático o la indicación de otro canal no equivalen a entregar la información pedida.</p>
-          <p><strong>Plazos pendientes de verificación.</strong> No se señala a un organismo como incumplidor sin verificar antes la fecha de recepción válida y el vencimiento legal.</p>
+          <p>Los plazos legales se informan cuando haya constancia de recepción; hasta entonces no señalamos incumplimientos.</p>
           <ul className="seguimiento">
               {seguimiento.map((s) => (
                 <li key={s.slug} className="seguimiento__item">
@@ -416,7 +415,7 @@ export default async function Inicio() {
                   </p>
                   <p className="seguimiento__datos">
                     {s.puntos != null && <><strong>{s.puntos} puntos documentales.</strong>{' '}</>}
-                    {s.fechaActualizacion && <>Última actuación informada: <time dateTime={s.fechaActualizacion}>{fechaLarga(s.fechaActualizacion)}</time>.</>}
+                    {s.fechaActualizacion && <>Última actuación: <time dateTime={s.fechaActualizacion}>{fechaLarga(s.fechaActualizacion)}</time>.</>}
                   </p>
                   <Bloques texto={s.descripcion} />
                   {s.documento && (
@@ -427,9 +426,7 @@ export default async function Inicio() {
                 </li>
               ))}
           </ul>
-          <p className="seguimiento__datos">Fuente de esta carga: información de seguimiento aportada por VaLoMi,
-            con corte al {fechaLarga(CORTE_SEGUIMIENTO)}. Las constancias y los textos literales que faltan se indican en cada pedido.
-            Los documentos solo se incorporan cuando exista una versión pública sin datos personales ni información operativa sensible.</p>
+          <p className="seguimiento__datos">Fuente: registro de VaLoMi al {fechaCorta(CORTE_SEGUIMIENTO)}.</p>
         </div>
       </section>
       )}

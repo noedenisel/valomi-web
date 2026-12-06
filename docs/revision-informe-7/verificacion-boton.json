@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks_count": 356,
+  "failures": [],
+  "scope": "Revisión local selectiva de los dos modos horizontales y del botón con texto ampliado al 200 %, después de corregir las cinco incidencias detectadas en la primera revisión. Las demás comprobaciones de la primera revisión ya habían pasado.",
+  "screenshots": [
+    "boton-menu-horizontal.png",
+    "boton-texto-ampliado.png"
+  ],
+  "production_changed": false,
+  "forms_submitted": false
+}
